@@ -7,16 +7,20 @@ University of Debrecen, Faculty of Informatics
  - **Web Development**
  - - HTML
  -  - CSS
- -  - JavaScript 
+ -  - JavaScript
+    -   - https://github.com/MarcellK06/MiskolcEgyetem
  -  - Bootstrap
  -  - ReactJS
+    -   - https://github.com/MarcellK06/SzalkaCar
  -  - Vite
  -  - NodeJS
  - **Desktop Development**
  -  - C# .NET
  -  - Python
+    -   - https://github.com/BME-VIK-MI-25/BME-VIK-MI-25
  - **Backend Development**
- - - PHP
+ -  - PHP
+    -   - https://github.com/MarcellK06/SzalkaCar/tree/api 
  -  - RestAPI
  - **Database**
  - - MongoDB
